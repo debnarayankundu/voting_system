@@ -42,7 +42,6 @@ Controls the voting and result-display modes and drives the LED outputs.
 
 - `rtl/`: Verilog source files.
 - `constraints/`: FPGA pin constraints.
-- `simulation/`: Testbenches.
 - `implementation/`: FPGA implementation reports.
 - `docs/`: Design documentation.
 - `images/`: Hardware photographs and screenshots.
