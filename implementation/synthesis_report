@@ -1,1 +1,256 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec 29 14:24:33 2026
+# Process ID: 215332
+# Current directory: /home/anirban/debnarayan/voting_machine/voting_machine.runs/synth_1
+# Command line: vivado -log votingmachine.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source votingmachine.tcl
+# Log file: /home/anirban/debnarayan/voting_machine/voting_machine.runs/synth_1/votingmachine.vds
+# Journal file: /home/anirban/debnarayan/voting_machine/voting_machine.runs/synth_1/vivado.jou
+# Running On        :anirban-OptiPlex-3050
+# Platform          :Ubuntu
+# Operating System  :Ubuntu 20.04.6 LTS
+# Processor Detail  :Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz
+# CPU Frequency     :3600.000 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :16642 MB
+# Swap memory       :2147 MB
+# Total Virtual     :18790 MB
+# Available Virtual :13814 MB
+#-----------------------------------------------------------
+source votingmachine.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1399.992 ; gain = 44.836 ; free physical = 3992 ; free virtual = 12834
+Command: read_checkpoint -auto_incremental -incremental /home/anirban/debnarayan/voting_machine/voting_machine.srcs/utils_1/imports/synth_1/votingmachine.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/anirban/debnarayan/voting_machine/voting_machine.srcs/utils_1/imports/synth_1/votingmachine.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top votingmachine -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Device 21-9227] Part: xc7z020clg484-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 215415
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2183.020 ; gain = 413.715 ; free physical = 2919 ; free virtual = 11761
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'votingmachine' [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/votingmachine.v:3]
+INFO: [Synth 8-6157] synthesizing module 'buttoncontrol' [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/buttoncontrol.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'buttoncontrol' (0#1) [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/buttoncontrol.v:1]
+INFO: [Synth 8-6157] synthesizing module 'votelogger' [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/votelogger.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'votelogger' (0#1) [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/votelogger.v:1]
+INFO: [Synth 8-6157] synthesizing module 'modeControl' [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/modeControl.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'modeControl' (0#1) [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/modeControl.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'votingmachine' (0#1) [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/sources_1/new/votingmachine.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2267.988 ; gain = 498.684 ; free physical = 2822 ; free virtual = 11665
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2282.832 ; gain = 513.527 ; free physical = 2820 ; free virtual = 11663
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2282.832 ; gain = 513.527 ; free physical = 2820 ; free virtual = 11663
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2282.832 ; gain = 0.000 ; free physical = 2820 ; free virtual = 11663
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/constrs_1/new/votingmachine.xdc]
+INFO: [Vivado 12-2286] Implicit search of objects for pattern 'clock' matched to 'port' objects. [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/constrs_1/new/votingmachine.xdc:31]
+Resolution: To avoid ambiguous patterns, provide proper objects using get commands e.g. [get_nets xyz].
+Finished Parsing XDC File [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/constrs_1/new/votingmachine.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/anirban/debnarayan/voting_machine/voting_machine.srcs/constrs_1/new/votingmachine.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/votingmachine_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/votingmachine_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2431.582 ; gain = 0.000 ; free physical = 2809 ; free virtual = 11652
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2431.582 ; gain = 0.000 ; free physical = 2809 ; free virtual = 11652
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2431.582 ; gain = 662.277 ; free physical = 2805 ; free virtual = 11649
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2805 ; free virtual = 11649
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2805 ; free virtual = 11649
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2804 ; free virtual = 11649
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   31 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 4     
++---Registers : 
+	               31 Bit    Registers := 1     
+	                8 Bit    Registers := 5     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   4 Input   31 Bit        Muxes := 1     
+	   2 Input   31 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2782 ; free virtual = 11631
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2781 ; free virtual = 11631
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2781 ; free virtual = 11631
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2783 ; free virtual = 11632
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    36|
+|3     |LUT1   |    39|
+|4     |LUT2   |    13|
+|5     |LUT3   |     4|
+|6     |LUT4   |    38|
+|7     |LUT5   |    53|
+|8     |LUT6   |    31|
+|9     |FDRE   |   187|
+|10    |IBUF   |     7|
+|11    |OBUF   |     8|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.586 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2439.586 ; gain = 521.531 ; free physical = 2797 ; free virtual = 11645
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 2439.594 ; gain = 670.281 ; free physical = 2797 ; free virtual = 11645
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2439.594 ; gain = 0.000 ; free physical = 2797 ; free virtual = 11645
+INFO: [Netlist 29-17] Analyzing 36 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2495.613 ; gain = 0.000 ; free physical = 3068 ; free virtual = 11914
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 31c7150d
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:29 ; elapsed = 00:00:26 . Memory (MB): peak = 2495.613 ; gain = 1088.684 ; free physical = 3069 ; free virtual = 11915
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1894.534; main = 1553.463; forked = 369.194
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3467.945; main = 2495.617; forked = 1028.355
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2519.625 ; gain = 0.000 ; free physical = 3069 ; free virtual = 11915
+INFO: [Common 17-1381] The checkpoint '/home/anirban/debnarayan/voting_machine/voting_machine.runs/synth_1/votingmachine.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file votingmachine_utilization_synth.rpt -pb votingmachine_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 14:25:09 2026...
 
